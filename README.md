@@ -14,7 +14,7 @@ The goal is to integrate AI as a thoughtful research assistant—helping you mov
 - Generate preliminary codes and categories using prompt-based natural language processing.  
 - Compare AI-suggested codes with your own human interpretations.  
 - Visualize and refine code frequency or relationships using **Power BI**.  
-- Reflect on interpretive differences and potential bias in `/deliverables/REFLECTION.md`.
+- Reflect on interpretive differences and potential bias in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).
 
 ## Tools You’ll Use
 - **Azure AI Studio (Prompt Flow)** – to analyze and extract qualitative codes from text.  
@@ -90,11 +90,11 @@ The goal is to integrate AI as a thoughtful research assistant—helping you mov
 - **Low agreement between AI and human codes?** Treat results as exploratory, not definitive, and note rationale in reflection.
 
 ## Deliverable Checklist
-- [x] Created structured qualitative dataset.  
-- [x] Generated AI-suggested codes in Azure AI Studio.  
-- [x] Reviewed and refined codes manually.  
-- [x] Visualized results in Power BI.  
-- [x] Documented reflection in `/deliverables/REFLECTION.md`.  
+- [ ] Created structured qualitative dataset.  
+- [ ] Generated AI-suggested codes in Azure AI Studio.  
+- [ ] Reviewed and refined codes manually.  
+- [ ] Visualized results in Power BI.  
+- [ ] Documented reflection in `/deliverables/REFLECTION.md`.  
 
 © 2025 Ethan Watrall. Licensed under the MIT License.  
 Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
