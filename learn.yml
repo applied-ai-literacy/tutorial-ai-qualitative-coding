@@ -1,0 +1,22 @@
+# How this appears on Learn, the Wunderkammer Labs learning library. Change it here, not in Learn.
+title: AI-Assisted Qualitative Coding
+description: Use AI to suggest first-pass codes for interviews, focus groups or open-ended survey answers. You
+  check them against your own coding, chart the themes, and reflect on bias in interpretation.
+topics:
+  - ai-practice
+  - data-workflows
+tools:
+  - Microsoft Foundry
+  - Excel
+  - Power BI
+difficulty: Intermediate
+duration: About 2 hours
+needs: A work or school Microsoft account with Power BI, and a spreadsheet of short responses to code. An
+  Azure subscription is needed for Microsoft Foundry, and using a model may cost money.
+license:
+  name: MIT
+  path: LICENSE
+attachments:
+  - path: deliverables/REFLECTION.md
+    page: README.md
+    label: Reflection template
