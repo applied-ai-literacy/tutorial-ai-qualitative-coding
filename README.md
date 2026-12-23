@@ -5,6 +5,8 @@
 
 *Accessibility verified: screen-reader friendly, plain-language compliant*
 
+Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
+
 Qualitative coding is essential for understanding meaning in interviews, focus groups, or open-ended survey responses—but it’s also time-intensive.  
 This tutorial shows how artificial intelligence can assist (not replace) human judgment in identifying patterns and themes. Using **Azure AI Studio**, **Excel Copilot**, and **Power BI**, you’ll generate preliminary codes, validate AI-generated categories, and reflect critically on interpretive bias.  
 The goal is to integrate AI as a thoughtful research assistant—helping you move from unstructured text to initial insights while maintaining transparency and scholarly integrity.
@@ -96,5 +98,4 @@ The goal is to integrate AI as a thoughtful research assistant—helping you mov
 - [ ] Visualized results in Power BI.  
 - [ ] Documented reflection in `/deliverables/REFLECTION.md`.  
 
-© 2025 Ethan Watrall. Licensed under the MIT License.  
-Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
+© 2025 Ethan Watrall. Licensed under the MIT License.
