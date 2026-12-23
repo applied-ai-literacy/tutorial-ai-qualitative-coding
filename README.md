@@ -8,23 +8,25 @@
 Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
 
 Qualitative coding is essential for understanding meaning in interviews, focus groups, or open-ended survey responses—but it’s also time-intensive.  
-This tutorial shows how artificial intelligence can assist (not replace) human judgment in identifying patterns and themes. Using **Azure AI Studio**, **Excel Copilot**, and **Power BI**, you’ll generate preliminary codes, validate AI-generated categories, and reflect critically on interpretive bias.  
+This tutorial shows how artificial intelligence can assist (not replace) human judgment in identifying patterns and themes. Using **Microsoft Foundry**, **Excel Copilot**, and **Power BI**, you’ll generate preliminary codes, validate AI-generated categories, and reflect critically on interpretive bias.  
 The goal is to integrate AI as a thoughtful research assistant—helping you move from unstructured text to initial insights while maintaining transparency and scholarly integrity.
 
 ## What You’ll Learn
-- Upload and analyze qualitative text data using **Azure AI Studio**.  
+- Upload and analyze qualitative text data using **Microsoft Foundry**.  
 - Generate preliminary codes and categories using prompt-based natural language processing.  
 - Compare AI-suggested codes with your own human interpretations.  
 - Visualize and refine code frequency or relationships using **Power BI**.  
 - Reflect on interpretive differences and potential bias in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).
 
 ## Tools You’ll Use
-- **Azure AI Studio (Prompt Flow)** – to analyze and extract qualitative codes from text.  
+- **Microsoft Foundry** (formerly Azure AI Studio) – to analyze and extract qualitative codes from text.  
 - **Excel Copilot** – to organize, cluster, and summarize coded data.  
 - **Power BI** – to visualize relationships and theme frequencies for validation.  
 
 ## Prerequisites
-- A Microsoft account with access to **Azure AI Studio** and **Power BI (education tier)**.  
+- A work or school Microsoft account. Power BI does not accept personal accounts.  
+- An Azure subscription for **Microsoft Foundry**. Azure bills you for the models you use, so check the price before you start.  
+- **If you don’t see Copilot in Excel:** it depends on your Microsoft 365 license. You can paste your text or table into [Copilot Chat](https://copilot.cloud.microsoft) and use the same prompts.  
 - A spreadsheet or `.csv` file containing short qualitative responses or interview excerpts.  
 - Familiarity with basic qualitative coding concepts and research ethics.  
 
@@ -35,24 +37,24 @@ The goal is to integrate AI as a thoughtful research assistant—helping you mov
 **Why:** Structuring data ensures the AI can process text consistently across samples.  
 **Validate:** Each row contains one complete text entry and a unique ID.
 
-### Step 2 – Access Azure AI Studio  
-**What:** Log in at [ai.azure.com](https://ai.azure.com) and select **Prompt Flow** or **Playground**.  
-**Why:** This interface allows natural-language prompts to generate initial qualitative codes.  
-**Validate:** You can open a new project with a text input window visible.
+### Step 2 – Open a Model in Microsoft Foundry  
+**What:** Sign in at [ai.azure.com](https://ai.azure.com) and create a project. Go to **Build → Catalog → Model Catalog**, choose a chat model, and select **Deploy → Default settings**. The playground opens when the model is ready.  
+**Why:** The playground lets you ask a model for initial qualitative codes in plain language.  
+**Validate:** You can type a message in the playground and get an answer.
 
-### Step 3 – Upload or Paste Text Data  
-**What:** Upload your `.csv` file or paste several responses into the input area.  
-**Why:** Providing raw qualitative data gives the AI material to code and summarize.  
-**Validate:** The text preview appears correctly formatted with clear sentence boundaries.
+### Step 3 – Paste Your Text Data  
+**What:** Remove names and other identifying details, then paste your responses into the playground with their `ResponseID`.  
+**Why:** The IDs let you match each code to its response later. Your consent forms may not allow sharing participants’ words with an AI service, so check first.  
+**Validate:** Each response appears with its ID and no identifying details.
 
 ### Step 4 – Generate Preliminary Codes  
 **What:** Enter a prompt such as:  
-> “Read the following responses and suggest 3–5 initial qualitative codes or themes.”  
+> “Read the following responses and suggest 3–5 initial qualitative codes or themes. Then list which codes apply to each ResponseID.”  
 **Why:** The AI generates candidate categories that summarize meaning across responses.  
 **Validate:** The output lists short, descriptive phrases such as “workload stress,” “team communication,” or “policy confusion.”
 
 ### Step 5 – Export Results to Excel  
-**What:** Copy or export AI-generated codes into **Excel Copilot**. Pair each response with the suggested codes.  
+**What:** Copy the AI-generated codes into **Excel Copilot**. Pair each response with the suggested codes.  
 **Why:** Excel allows sorting, grouping, and validation through additional human review.  
 **Validate:** Each text entry now has one or more assigned codes in the adjacent cells.
 
@@ -93,7 +95,7 @@ The goal is to integrate AI as a thoughtful research assistant—helping you mov
 
 ## Deliverable Checklist
 - [ ] Created structured qualitative dataset.  
-- [ ] Generated AI-suggested codes in Azure AI Studio.  
+- [ ] Generated AI-suggested codes in Microsoft Foundry.  
 - [ ] Reviewed and refined codes manually.  
 - [ ] Visualized results in Power BI.  
 - [ ] Documented reflection in `/deliverables/REFLECTION.md`.  
